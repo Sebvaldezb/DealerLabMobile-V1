@@ -1,0 +1,10 @@
+DEALERLAB MÓVIL — instalación PWA
+
+1. Extrae el ZIP. Publica los archivos de esta carpeta juntos en un alojamiento estático HTTPS (por ejemplo GitHub Pages). No necesita backend.
+2. Abre la dirección HTTPS en Safari del iPhone/iPad. Compartir > Agregar a pantalla de inicio > Abrir como app web > Agregar.
+3. Abre desde el icono con Internet y espera “Disponible sin conexión”. Activa modo avión y comprueba que inicia y funciona.
+4. El historial se conserva localmente en el almacenamiento de la app. Eliminar la app o sus datos puede borrar el historial.
+
+Para probar en PC: desde esta carpeta ejecuta python -m http.server 8080 y abre http://localhost:8080. No uses la IP LAN de la PC para instalar sin HTTPS.
+
+Contiene los tres modos existentes: sumas, resolución individual y mesa de siete posiciones. No incluye todavía el entrenador separado de pagos 3:2, splits ni dobles.
