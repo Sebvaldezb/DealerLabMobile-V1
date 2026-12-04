@@ -1,5 +1,5 @@
-const CACHE='dealerlab-blackjack-mobile-v1';
-const FILES=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'];
-self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('dealerlab-blackjack-mobile-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',event=>{const req=event.request;if(req.method!=='GET'||!req.url.startsWith(self.registration.scope))return;if(req.mode==='navigate'){event.respondWith(caches.open(CACHE).then(c=>c.match('./index.html')).then(r=>r||fetch(req)));return;}event.respondWith(caches.open(CACHE).then(c=>c.match(req)).then(r=>r||fetch(req)));});
+const CACHE='dealerlab-blackjack-mobile-v3';
+const FILES=['./','./index.html','./pagos.html','./liquidacion.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(x=>new Request(x,{cache:'reload'})))).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('dealerlab-blackjack-mobile-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||!r.url.startsWith(self.registration.scope))return;e.respondWith(caches.open(CACHE).then(async c=>{const u=new URL(r.url),base=new URL(self.registration.scope).pathname;const path=u.pathname.slice(base.length);const route=['','index.html','pagos.html','liquidacion.html'].includes(path)?'./'+(path||'index.html'):null;if(r.mode==='navigate'&&route){try{const fresh=await fetch(r);if(fresh.ok){await c.put(route,fresh.clone());return fresh}}catch{}return (await c.match(route))||Response.error()}return (await c.match(r,{ignoreSearch:true}))||fetch(r)}))});
