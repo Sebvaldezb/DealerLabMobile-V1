@@ -1,10 +1,11 @@
-DEALERLAB MÓVIL — instalación PWA
+DealerLab Mobile V5.1 — actualización funcional
+1. Haz un respaldo de tu historial desde la versión instalada si está disponible. V5.1 ofrece Exportar respaldo en Progreso.
+2. Descomprime este ZIP. Sube TODOS los archivos que contiene a la raíz de tu repositorio existente, reemplazando los que tengan el mismo nombre. No subas el ZIP ni la carpeta contenedora.
+3. Confirma los cambios en main y verifica que GitHub Pages termine de publicar.
+4. Abre la app con Internet y verifica que el menú indique V5.1 y "Disponible sin conexión". Cierra/reabre la aplicación si todavía muestra la anterior. No elimines la PWA: el historial usa almacenamiento local.
+5. Prueba los módulos y el modo avión.
 
-1. Extrae el ZIP. Publica los archivos de esta carpeta juntos en un alojamiento estático HTTPS (por ejemplo GitHub Pages). No necesita backend.
-2. Abre la dirección HTTPS en Safari del iPhone/iPad. Compartir > Agregar a pantalla de inicio > Abrir como app web > Agregar.
-3. Abre desde el icono con Internet y espera “Disponible sin conexión”. Activa modo avión y comprueba que inicia y funciona.
-4. El historial se conserva localmente en el almacenamiento de la app. Eliminar la app o sus datos puede borrar el historial.
-
-Para probar en PC: desde esta carpeta ejecuta python -m http.server 8080 y abre http://localhost:8080. No uses la IP LAN de la PC para instalar sin HTTPS.
-
-Contiene los tres modos existentes: sumas, resolución individual y mesa de siete posiciones. No incluye todavía el entrenador separado de pagos 3:2, splits ni dobles.
+Nuevos módulos: resolución de 1/3/7 posiciones, splits hasta cuatro manos y dobles; pagos con nueve fichas; simulación con peticiones del jugador y reparto/destape; ajustes y progreso; reanudación en los nuevos entrenadores.
+Reglas: ganancia (sin devolver principal) 1:1 / BJ 3:2, 21 después de split no es natural; división por rango igual; ases divididos reciben una carta salvo resplit configurado; revisión temprana de blackjack del dealer; H17, doble después de split y resplit de ases configurables. Apuesta inicial en incrementos de 5. No incluye seguro, rendición ni apuestas laterales.
+Historial: no se cambian las claves antiguas. Entrenadores clásicos retenidos en Progreso. Reanudación y preferencias completas solo en nuevos módulos. Algunas preferencias afectan clásicos según compatibilidad; vibración y bloqueo de pantalla dependen del navegador.
+Pruebas: motor de cálculo, generación de rondas y UI en Chromium con HTML/scripts insertados y almacenamiento simulado. El servidor local se encuentra bloqueado en el entorno de pruebas. Validación de la caché offline, almacenamiento real y Safari/iPhone queda pendiente.
