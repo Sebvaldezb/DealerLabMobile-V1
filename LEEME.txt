@@ -1,4 +1,9 @@
-DealerLab Mobile V5.4 — Realismo profesional
-Actualización acumulativa: 28 archivos en raíz. Exporta primero el respaldo JSON desde Progreso. Descomprime y sube TODOS los archivos al repositorio existente; reemplaza los de igual nombre. No elimines datos del sitio. Abre la PWA con Internet, busca actualización y verifica V5.4, luego prueba modo avión.
-Novedades: lectura de stacks con valores/colores de tu casino y cantidad oculta (visible en aprendizaje), eficiencia matemática de pagos con fichas en Práctica y Simulador, auditoría de decisiones y pagos, seguros 2:1, cronómetro de chipeo (200 fichas, 10 stacks de 20, objetivo 90 segundos), distracciones visuales opcionales. Los nuevos ejercicios tienen guardado, cronómetro, repaso de errores y respuestas lentas y modos aprendizaje/velocidad/evaluación. Las marcas físicas no cuentan como precisión de respuestas; el usuario confirma manualmente su cantidad y técnica. No se penalizan pagos exactos que usen más fichas que el mínimo matemático; el protocolo de tu casino tiene prioridad. Seguro de hasta la mitad de la apuesta inicial, gana 2:1 si el dealer tiene blackjack natural; solo se evalúa el seguro, no la apuesta principal ni even money. Sin dinero real.
-Se conservan los cinco módulos, Smart Training V5.3 y las claves de almacenamiento. El diagnóstico adaptativo de V5.3 no incorpora aún las nuevas competencias automáticamente. Los avisos visuales son simulados, no audio real del casino. El cronómetro físico sigue al bloquear la pantalla si no lo pausas; usa Guardar y salir para pausar. Safari real y actualización offline deben comprobarse en el iPhone.
+DEALERLAB MOBILE V5.5 — PERFORMANCE ANALYTICS
+
+Actualización acumulativa sobre V5.4. Sube todos los archivos a la raíz del mismo repositorio GitHub Pages. No borres tu instalación ni los datos locales. Antes, exporta un respaldo JSON desde Mi progreso.
+
+Nuevo: Mi progreso > Ver análisis de rendimiento. Periodos 7/30/90 días o todo; comparación con periodo anterior; gráfica de actividad, objetivos, perfil de Smart Training, patrones lentos/incorrectos, récords por entrenador, diagnóstico y chipeo. CSV de sesiones y respaldo JSON de objetivos.
+
+Los datos de precisión se ponderan por respuestas. No se mezclan promedios con medianas ni se estiman tiempos individuales de sesiones antiguas. Perfil detallado a partir de Smart Training. Chipeo separado y manual. Los objetivos son personales, no estándares oficiales.
+
+Abre con Internet, comprueba V5.5, después prueba modo avión. Si no actualiza, usa Buscar actualización y recarga. Los datos están en almacenamiento local; exporta respaldos periódicamente.
