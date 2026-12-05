@@ -12,6 +12,7 @@ function profit(h,d){return result(h,d)==='Pagar'?(total(h.cards,h.split).natura
 const money=u=>'$'+(u/2).toLocaleString('en-US',{maximumFractionDigits:1});
 function chipTotal(counts){return counts.reduce((s,n,i)=>s+n*denominations[i].u,0)}
 function suggest(u){let a=[];for(const d of denominations){let n=Math.floor(u/d.u);a.push(n);u-=n*d.u}return a}
+function optimal(u){if(!Number.isSafeInteger(u)||u<0||u%5!==0||u>2000000)throw Error('Importe no representable');const n=u/5,dp=new Int32Array(n+1),prev=new Int8Array(n+1),coins=C.denominations.map(d=>d.u/5);for(let j=1;j<=n;j++){let best=Infinity,k=-1;for(let i=0;i<coins.length;i++)if(coins[i]<=j&&dp[j-coins[i]]+1<best){best=dp[j-coins[i]]+1;k=i}dp[j]=best;prev[j]=k}let a=Array(9).fill(0);for(let j=n;j>0;){let i=prev[j];a[i]++;j-=coins[i]}return {count:dp[n],counts:a}}
 function canSplit(h,seat,c){return c.splits&&h.cards.length===2&&h.cards[0].r===h.cards[1].r&&seat.hands.length<4&&(!h.splitAce||c.resplitAces)}
 function canDouble(h,c){return h.cards.length===2&&!total(h.cards,h.split).natural&&!h.splitAce&&(!h.split||c.das)&&c.doubles}
 function makeHand(cards,bet,split=false,splitAce=false){return {cards,bet,split,splitAce,double:false,played:false,settled:false}}
@@ -22,5 +23,5 @@ function apply(r,c,a){const s=r.seats[r.seat],h=s.hands[r.hand];if(a==='Repartir
 function advancePlayer(r){let s=r.seats[r.seat];if(++r.hand<s.hands.length)return true;r.hand=0;return --r.seat>=0}
 function finishDealer(r,c){while(total(r.d).t<17||(c.h17&&total(r.d).t===17&&total(r.d).soft))r.d.push(r.deck.pop())}
 function finishRound(r,c){if(total(r.d).natural){r.seats.forEach(s=>s.hands.forEach(h=>h.played=true));return r}let guard=0;while(r.seat>=0&&guard++<1000){const h=r.seats[r.seat].hands[r.hand];if(h.played){advancePlayer(r);continue}apply(r,c,playerAction(r,c))}if(guard>=1000)throw Error('Ronda sin terminar');finishDealer(r,c);return r}
-const api={denominations,rand,pick,shoe,value,total,result,profit,blackjackProfit,money,chipTotal,suggest,canSplit,canDouble,makeHand,round,playerAction,apply,advancePlayer,finishDealer,finishRound};if(typeof module!=='undefined')module.exports=api;else root.DL=api;
+const api={denominations,rand,pick,shoe,value,total,result,profit,blackjackProfit,money,chipTotal,suggest,optimal,canSplit,canDouble,makeHand,round,playerAction,apply,advancePlayer,finishDealer,finishRound};if(typeof module!=='undefined')module.exports=api;else root.DL=api;
 })(typeof window!=='undefined'?window:globalThis);
