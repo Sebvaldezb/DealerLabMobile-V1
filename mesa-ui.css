@@ -1,0 +1,49 @@
+/* DealerLab: motor visual de mesa, no modifica sumas flash */
+.mesa-real{background:radial-gradient(ellipse at 50% 0%,#28624b,#123b30 75%)!important;border:2px solid #826b49!important;border-radius:22px!important;box-shadow:inset 0 0 0 3px #142b23;gap:8px!important;padding:12px!important;isolation:isolate;overflow:visible!important;}
+.mesa-real.mesa-completa{border-radius:48% 48% 16px 16px / 24% 24% 16px 16px!important;padding-top:14px!important;}
+.mesa-real:before{display:none!important}
+.mesa-real #playerLabel,.mesa-real #prompt,.mesa-real .playerlabel{font-weight:750;letter-spacing:.035em;}
+.mesa-real #dealerArea,.mesa-real #dealerBox,.mesa-real .dealer-zone{border-top:1px solid #d0e8d64d;padding-top:7px;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:12px;min-width:0;}
+.mesa-real #dealerArea.hide,.mesa-real #dealerBox[hidden]{display:none!important}
+.mesa-real #dealerBox .divider{display:none;}
+.mesa-real #dealerBox .cards,.mesa-real #dealerArea .cards,.mesa-real .dealer-zone .cards{min-height:0;}
+.mesa-real .rtl-stack{--cw:clamp(49px,15vw,68px);--ch:calc(var(--cw)*1.42);--dx:clamp(25px,7.5vw,35px);--dy:12px;display:flex!important;flex-direction:row-reverse;justify-content:center!important;align-items:flex-start!important;flex-wrap:nowrap!important;gap:0!important;min-width:0;width:100%;min-height:0;box-sizing:border-box;padding:0 4px 4px;}
+.mesa-real .rtl-stack>.playing,.mesa-real .rtl-stack>.card{width:var(--cw)!important;height:var(--ch)!important;position:relative;flex:0 0 var(--cw);margin-top:calc(var(--i)*var(--dy));border:1px solid #ded6c9!important;border-radius:6px!important;display:flex!important;flex-direction:column;align-items:flex-start!important;justify-content:flex-start!important;padding:4px 5px!important;box-sizing:border-box;box-shadow:0 3px 6px #0005;line-height:1.05;}
+.mesa-real .rtl-stack>:not(:first-child){margin-right:calc(var(--dx) - var(--cw));}
+.mesa-real .rtl-stack .rank,.mesa-real .rtl-stack .card>span:first-child,.mesa-real .rtl-stack .playing>b{font-size:clamp(18px,5.1vw,25px)!important;font-weight:850;line-height:1;}
+.mesa-real .rtl-stack .suit,.mesa-real .rtl-stack .playing>span:not(.rank):not(.corner-back),.mesa-real .rtl-stack .card>i{font-size:15px!important;margin:1px 0 0!important;font-style:normal;}
+.mesa-real .rtl-stack .corner-back{position:absolute;right:4px;bottom:4px;font-size:12px!important;font-weight:850;line-height:1;transform:rotate(180deg);white-space:nowrap;}
+.mesa-real .rtl-stack .double-card{transform:rotate(-90deg);margin-top:calc(var(--i)*var(--dy) + 17px)!important;margin-right:calc(var(--dx) - var(--cw) + 5px)!important;}
+.mesa-real .rtl-stack.has-double{padding-bottom:14px;}
+.mesa-real .rtl-stack.compact{--cw:36px;--dx:22px;--dy:5px;width:auto;min-width:0;}
+.mesa-real .rtl-stack.compact>.playing,.mesa-real .rtl-stack.compact>.card{padding:3px!important;}
+.mesa-real .rtl-stack.compact .rank,.mesa-real .rtl-stack.compact .card>span:first-child,.mesa-real .rtl-stack.compact .playing>b{font-size:15px!important;}
+.mesa-real .rtl-stack.compact .suit,.mesa-real .rtl-stack.compact .playing>span:not(.rank):not(.corner-back),.mesa-real .rtl-stack.compact .card>i{font-size:11px!important;}
+.mesa-real .rtl-stack.compact .corner-back{font-size:9px!important;right:3px;bottom:3px;}
+.mesa-real .tablepos,.mesa-real .tablePreview,.mesa-real .positions{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;align-items:start;padding:0 1px 4px;}
+.mesa-real .tablepos.hide,.mesa-real .tablePreview[hidden],.mesa-real .positions[hidden]{display:none!important;}
+.mesa-real .tablepos>*,.mesa-real .tablePreview>*,.mesa-real .positions>*{min-width:0;width:auto;box-sizing:border-box;margin-top:calc(var(--arc,0)*7px);border-radius:7px;}
+.mesa-real .tablepos .mini{font-size:10px!important;line-height:1.2;overflow-wrap:anywhere;}
+.mesa-real .tablepos b,.mesa-real .tablePreview b{font-size:11px;}
+.mesa-real .tablepos .active,.mesa-real .tablePreview .active,.mesa-real .positions .active{outline:2px solid #f6d88b!important;outline-offset:1px;background:#635331!important;color:#fff!important;}
+.mesa-real .tablepos .done,.mesa-real .tablePreview .done,.mesa-real .positions .done{opacity:.65;}
+.mesa-real .betrow{font-variant-numeric:tabular-nums;gap:8px;}
+#decision button,#decisions button{touch-action:manipulation;min-height:56px;}
+#decision button:focus-visible,#decisions button:focus-visible{outline:3px solid #d4baff;outline-offset:2px;}
+@media(max-width:360px){.mesa-real{padding:8px!important;}.mesa-real .rtl-stack{--cw:47px;--dx:24px;--dy:10px;}.mesa-real .rtl-stack.compact{--cw:32px;--dx:18px;--dy:4px;}}
+@media(max-height:720px) and (orientation:portrait){.mesa-real{gap:5px!important;padding:9px!important;}.mesa-real .rtl-stack{--cw:53px;--dx:26px;--dy:10px;}.mesa-real .rtl-stack.compact{--cw:32px;--dx:18px;--dy:4px;}}
+@media(orientation:landscape) and (max-height:520px){.mesa-real{gap:5px!important;padding:8px!important;}.mesa-real .rtl-stack{--cw:48px;--dx:25px;--dy:7px;}.mesa-real .rtl-stack.compact{--cw:29px;--dx:18px;--dy:3px;}.mesa-real .tablepos>*,.mesa-real .tablePreview>*,.mesa-real .positions>*{margin-top:calc(var(--arc,0)*4px);}}
+/* Mantener ambos índices visibles: el escalonamiento se adapta a la cantidad de cartas. */
+.mesa-real .rtl-stack{--dy:29px;}
+.mesa-real .rtl-stack .rank,.mesa-real .rtl-stack .card>span:first-child,.mesa-real .rtl-stack .playing>b{font-size:21px!important;}
+.mesa-real .rtl-stack.compact{--dy:20px;}
+.mesa-real .rtl-stack.dense{--cw:49px;--dx:28px;--dy:24px;}
+.mesa-real .rtl-stack.dense .rank,.mesa-real .rtl-stack.dense .card>span:first-child,.mesa-real .rtl-stack.dense .playing>b{font-size:18px!important;}
+.mesa-real .rtl-stack.compact.dense{--cw:32px;--dx:19px;--dy:18px;}
+.mesa-real .rtl-stack.compact.dense .rank,.mesa-real .rtl-stack.compact.dense .card>span:first-child,.mesa-real .rtl-stack.compact.dense .playing>b{font-size:13px!important;}
+.mesa-real .rtl-stack .double-card{margin-top:calc(var(--i)*var(--dy) - 5px)!important;}
+@media(max-height:720px),(max-width:360px){.mesa-real .rtl-stack{--dy:25px;}.mesa-real .rtl-stack .rank,.mesa-real .rtl-stack .card>span:first-child,.mesa-real .rtl-stack .playing>b{font-size:19px!important;}.mesa-real .rtl-stack.compact{--dy:18px;}.mesa-real .rtl-stack.compact .rank,.mesa-real .rtl-stack.compact .card>span:first-child,.mesa-real .rtl-stack.compact .playing>b{font-size:14px!important;}.mesa-real .rtl-stack.dense{--dy:23px;}.mesa-real .rtl-stack.compact.dense{--dy:17px;}}
+
+.cards:not(.rtl-stack){flex-wrap:wrap;}
+.mesa-real .betrow{flex-wrap:wrap;}
+.mesa-real .rtl-stack.dense{--dx:clamp(22px,7vw,28px);}

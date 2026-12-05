@@ -1,5 +1,5 @@
-const CACHE='dealerlab-blackjack-mobile-v4';
-const FILES=['./','./index.html','./pagos.html','./liquidacion.html','./velocidad.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'];
+const CACHE='dealerlab-blackjack-mobile-v5visual1';
+const FILES=['./','./index.html','./pagos.html','./liquidacion.html','./velocidad.html','./mesa-ui.css','./mesa-ui.js','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(x=>new Request(x,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('dealerlab-blackjack-mobile-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||!r.url.startsWith(self.registration.scope))return;e.respondWith(caches.open(CACHE).then(async c=>{const u=new URL(r.url),base=new URL(self.registration.scope).pathname;const path=u.pathname.slice(base.length);const route=['','index.html','pagos.html','liquidacion.html','velocidad.html'].includes(path)?'./'+(path||'index.html'):null;if(r.mode==='navigate'&&route){try{const fresh=await fetch(r);if(fresh.ok){await c.put(route,fresh.clone());return fresh}}catch{}return (await c.match(route))||Response.error()}return (await c.match(r,{ignoreSearch:true}))||fetch(r)}))});
