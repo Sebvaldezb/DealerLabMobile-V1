@@ -1,11 +1,10 @@
-DealerLab Mobile V5.1 — actualización funcional
-1. Haz un respaldo de tu historial desde la versión instalada si está disponible. V5.1 ofrece Exportar respaldo en Progreso.
-2. Descomprime este ZIP. Sube TODOS los archivos que contiene a la raíz de tu repositorio existente, reemplazando los que tengan el mismo nombre. No subas el ZIP ni la carpeta contenedora.
-3. Confirma los cambios en main y verifica que GitHub Pages termine de publicar.
-4. Abre la app con Internet y verifica que el menú indique V5.1 y "Disponible sin conexión". Cierra/reabre la aplicación si todavía muestra la anterior. No elimines la PWA: el historial usa almacenamiento local.
-5. Prueba los módulos y el modo avión.
+DealerLab Mobile V5.2 — Optimization & UX
+1. Exporta un respaldo desde Progreso en la versión instalada.
+2. Descomprime este ZIP. Sube todos los 20 archivos a la raíz del repositorio existente, reemplazando los que tengan el mismo nombre. No subas el ZIP ni la carpeta contenedora.
+3. Confirma los cambios en main y verifica GitHub Pages.
+4. Abre con Internet. Comprueba que diga V5.2. Si permanece V5.1, cierra/reabre y recarga en Safari. En V5.2 existe Buscar actualización. No borres los datos del sitio ni desinstales la PWA.
+5. Verifica los cinco módulos, tu historial y el modo avión.
 
-Nuevos módulos: resolución de 1/3/7 posiciones, splits hasta cuatro manos y dobles; pagos con nueve fichas; simulación con peticiones del jugador y reparto/destape; ajustes y progreso; reanudación en los nuevos entrenadores.
-Reglas: ganancia (sin devolver principal) 1:1 / BJ 3:2, 21 después de split no es natural; división por rango igual; ases divididos reciben una carta salvo resplit configurado; revisión temprana de blackjack del dealer; H17, doble después de split y resplit de ases configurables. Apuesta inicial en incrementos de 5. No incluye seguro, rendición ni apuestas laterales.
-Historial: no se cambian las claves antiguas. Entrenadores clásicos retenidos en Progreso. Reanudación y preferencias completas solo en nuevos módulos. Algunas preferencias afectan clásicos según compatibilidad; vibración y bloqueo de pantalla dependen del navegador.
-Pruebas: motor de cálculo, generación de rondas y UI en Chromium con HTML/scripts insertados y almacenamiento simulado. El servidor local se encuentra bloqueado en el entorno de pruebas. Validación de la caché offline, almacenamiento real y Safari/iPhone queda pendiente.
+Cambios: motor compartido para cálculo de manos, comparación, baraja y pagos; resumen de progreso de los cinco almacenes anteriores sin migrar sus claves; estados de actualización; control de submanos y posiciones; objetivos de accesibilidad de botones; correcciones de repaso, ajustes y restauración de sesiones nuevas. Los entrenadores clásicos mantienen sus ajustes y almacenamiento específicos; el repaso de simulación completa sigue pendiente. Las preferencias visuales se conservan.
+Reglas: sin apuestas reales. Ganancia 1:1 o BJ 3:2 (sin devolución del principal), dobles, splits hasta cuatro manos, H17 y reglas configurables. No incluye seguros, rendición ni apuestas laterales.
+Validación: pruebas del motor en Node y flujos móviles en Chromium con HTML/scripts insertados y almacenamiento simulado. Las pruebas de servidor/servicio offline están bloqueadas en este entorno; falta validación real en Safari, instalación, caché y persistencia. Conserva el ZIP V5.1 como respaldo.
