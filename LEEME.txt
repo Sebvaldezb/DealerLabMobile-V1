@@ -1,10 +1,4 @@
-DealerLab Mobile V5.2 — Optimization & UX
-1. Exporta un respaldo desde Progreso en la versión instalada.
-2. Descomprime este ZIP. Sube todos los 20 archivos a la raíz del repositorio existente, reemplazando los que tengan el mismo nombre. No subas el ZIP ni la carpeta contenedora.
-3. Confirma los cambios en main y verifica GitHub Pages.
-4. Abre con Internet. Comprueba que diga V5.2. Si permanece V5.1, cierra/reabre y recarga en Safari. En V5.2 existe Buscar actualización. No borres los datos del sitio ni desinstales la PWA.
-5. Verifica los cinco módulos, tu historial y el modo avión.
-
-Cambios: motor compartido para cálculo de manos, comparación, baraja y pagos; resumen de progreso de los cinco almacenes anteriores sin migrar sus claves; estados de actualización; control de submanos y posiciones; objetivos de accesibilidad de botones; correcciones de repaso, ajustes y restauración de sesiones nuevas. Los entrenadores clásicos mantienen sus ajustes y almacenamiento específicos; el repaso de simulación completa sigue pendiente. Las preferencias visuales se conservan.
-Reglas: sin apuestas reales. Ganancia 1:1 o BJ 3:2 (sin devolución del principal), dobles, splits hasta cuatro manos, H17 y reglas configurables. No incluye seguros, rendición ni apuestas laterales.
-Validación: pruebas del motor en Node y flujos móviles en Chromium con HTML/scripts insertados y almacenamiento simulado. Las pruebas de servidor/servicio offline están bloqueadas en este entorno; falta validación real en Safari, instalación, caché y persistencia. Conserva el ZIP V5.1 como respaldo.
+DealerLab Mobile V5.3 — Smart Training
+Actualización acumulativa: 24 archivos en raíz. Exporta primero el respaldo JSON desde Progreso. Descomprime y sube todos los archivos al repositorio existente; reemplaza los de igual nombre. No elimines datos del sitio. Abre la PWA con Internet, busca actualización y verifica V5.3, luego prueba modo avión.
+Novedades: evaluación de 28 preguntas (4 por competencia), sesiones adaptativas de 5/10/15/30 minutos de respuesta activa, refuerzo por errores y lentitud, mediana de aciertos, objetivos personalizados, conservación de sesión, historial y exportación. Smart Training usa sus propios datos por respuesta; las sesiones antiguas aparecen en el resumen global pero no se reinterpretan como diagnóstico. Las metas son propuestas, no normas del casino. Los cinco módulos originales siguen accesibles. Sin dinero real.
+La duración termina después de responder la pregunta activa; máximo 1000 respuestas por sesión. El diagnóstico no revela la corrección hasta el final. En reparto acumulativo se muestra el total anterior y la última carta; el modo de memoria original permanece en Reparto acumulativo. Pago numérico 3:2: ganancia únicamente.
