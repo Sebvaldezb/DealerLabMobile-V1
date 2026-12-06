@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "DealerLab — Entrenamiento Blackjack",
+  "name": "DealerLab — Blackjack y Ruleta",
   "short_name": "DealerLab",
-  "description": "Entrenamiento de sumas, resolución de manos y mesa completa sin apuestas reales.",
+  "description": "Entrenamiento de dealer sin dinero real: Blackjack y Ruleta.",
   "lang": "es-MX",
   "start_url": "./index.html",
   "scope": "./",

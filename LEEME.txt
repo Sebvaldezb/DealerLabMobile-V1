@@ -1,3 +1,11 @@
+DEALERLAB MOBILE V7.0 — ROULETTE / PRIMERA ETAPA
+
+Actualización acumulativa de V6.0. Subir los 42 archivos a la raíz; exportar respaldo antes. En Inicio, abrir Entrenar ruleta. Las pantallas de Blackjack conservan su versión de módulo V6.0.
+Tablas 5, 6, 8, 11, 17, 25 y 35 del 1 al 20; reconocimiento visual de pleno, medio, tres números, cuadro y línea; combinados en unidades y fichas con denominaciones del casino. El tablero se limita a 1–36; no simula cero/doble cero ni apuestas exteriores. El 6:1 corresponde a primeros cinco de ruleta americana; 25 es práctica matemática sin atribuirlo a una apuesta. Nombres tres números y cuadro provisionales. Ganancias excluyen principal. No hay apuestas reales.
+Refuerzo de errores y respuestas de más de 3 s; estadísticas y sesión de ruleta separadas, incluidas en respaldo y resumen general. Smart Training de Blackjack permanece separado. El refuerzo es ponderado; selecciona Todas + 140 para un examen de cobertura completa, cada operación una sola vez. Sin refuerzo las operaciones no se repiten hasta agotar el conjunto.
+Caché: 41 entradas. Verifica diagnóstico, modo avión y recuperación real en iPhone. No desinstales ni borres datos.
+
+NOTAS DE BLACKJACK ANTERIORES:
 DEALERLAB MOBILE V6.0 — CIERRE FUNCIONAL / VALIDACIÓN EN DISPOSITIVO
 
 Actualización acumulativa sobre RC5. Exporta un respaldo JSON en Progreso. Sube los 38 archivos a la raíz del repositorio existente. No desinstales ni borres el almacenamiento.
