@@ -1,9 +1,9 @@
-DEALERLAB MOBILE V5.5 — PERFORMANCE ANALYTICS
+DEALERLAB MOBILE V6.0 RC1 — BLACKJACK PROFESSIONAL
 
-Actualización acumulativa sobre V5.4. Sube todos los archivos a la raíz del mismo repositorio GitHub Pages. No borres tu instalación ni los datos locales. Antes, exporta un respaldo JSON desde Mi progreso.
+Actualización acumulativa sobre V5.5. Exporta el respaldo JSON en Progreso antes de subir todos los archivos a la raíz del mismo repositorio. No borres la instalación ni el almacenamiento local.
 
-Nuevo: Mi progreso > Ver análisis de rendimiento. Periodos 7/30/90 días o todo; comparación con periodo anterior; gráfica de actividad, objetivos, perfil de Smart Training, patrones lentos/incorrectos, récords por entrenador, diagnóstico y chipeo. CSV de sesiones y respaldo JSON de objetivos.
+Reparto inicial: P1 → PN → dealer, dos vueltas. Solicitudes de jugadores: P1 → PN. Liquidación final: PN → P1; submanos en su orden A–D. Las manos pasadas se cobran durante el turno. Apilado de cartas: derecha a izquierda, independiente del recorrido. Las rondas antiguas ya guardadas conservan su orden hasta completarse.
 
-Los datos de precisión se ponderan por respuestas. No se mezclan promedios con medianas ni se estiman tiempos individuales de sesiones antiguas. Perfil detallado a partir de Smart Training. Chipeo separado y manual. Los objetivos son personales, no estándares oficiales.
+Nuevos indicadores de dirección y siguiente destino. Corrección del optimizador de fichas para que no dependa de una variable externa. Conserva todos los módulos y claves de historial.
 
-Abre con Internet, comprueba V5.5, después prueba modo avión. Si no actualiza, usa Buscar actualización y recarga. Los datos están en almacenamiento local; exporta respaldos periódicamente.
+Abre con Internet, busca actualización y comprueba V6.0 RC1; prueba modo avión. La validación en Safari real sigue pendiente.
