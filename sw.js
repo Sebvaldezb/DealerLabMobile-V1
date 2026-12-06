@@ -1,1 +1,28 @@
-const CACHE='dealerlab-blackjack-mobile-v60-rc4';const FILES=['./','./index.html','./bonos.html','./bonos-core.js','./bonos.js','./bonos.css','./analytics.html','./analytics-core.js','./analytics.js','./analytics.css','./profesional.html','./pro.js','./pro-core.js','./pro.css','./smart.html','./smart.js','./smart-core.js','./smart.css','./practica.html','./core.js','./app.css','./practice.js','./prefs.js','./home.js','./legacy-prefs.js','./clasico.html','./pagos.html','./liquidacion.html','./velocidad.html','./mesa-ui.css','./mesa-ui.js','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png'];self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(x=>new Request(x,{cache:'reload'})))).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('dealerlab-blackjack-mobile-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||!r.url.startsWith(self.registration.scope))return;e.respondWith(caches.open(CACHE).then(async c=>{const url=new URL(r.url);if(r.mode==='navigate'){let path=url.pathname.slice(new URL(self.registration.scope).pathname.length)||'index.html';if(FILES.includes('./'+path)){let hit=await c.match('./'+path);if(hit)return hit}}let hit=await c.match(r,{ignoreSearch:true});return hit||fetch(r)}))});
+importScripts('./release.js');
+const {cache:CACHE,files:FILES,version:VERSION}=self.DLRelease;
+self.addEventListener('install',e=>e.waitUntil((async()=>{
+ const c=await caches.open(CACHE);
+ await c.addAll(FILES.map(x=>new Request(x,{cache:'reload'})));
+ await self.skipWaiting();
+})()));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{
+ const c=await caches.open(CACHE);
+ const hits=await Promise.all(FILES.map(x=>c.match(x)));
+ if(hits.every(r=>r&&r.ok))await Promise.all((await caches.keys()).filter(k=>k.startsWith('dealerlab-blackjack-mobile-')&&k!==CACHE).map(k=>caches.delete(k)));
+ await self.clients.claim();
+})()));
+self.addEventListener('message',e=>{
+ if(e.data?.type!=='DL_HEALTH'||!e.ports[0])return;
+ e.waitUntil((async()=>{try{
+ const exists=await caches.has(CACHE);const missing=[];
+ if(exists){const c=await caches.open(CACHE);await Promise.all(FILES.map(async f=>{const r=await c.match(f);if(!r||!r.ok)missing.push(f)}))}else missing.push(...FILES);
+ e.ports[0].postMessage({version:VERSION,cache:CACHE,total:FILES.length,missing:missing.sort()});
+ }catch{e.ports[0].postMessage({version:VERSION,error:'No se pudo leer la caché.'})}})());
+});
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||!r.url.startsWith(self.registration.scope))return;
+ e.respondWith((async()=>{const c=await caches.open(CACHE);const url=new URL(r.url);
+ const path=url.pathname.slice(new URL(self.registration.scope).pathname.length)||'index.html';
+ if(r.mode==='navigate'&&FILES.includes('./'+path)){const hit=await c.match('./'+path);if(hit)return hit}
+ const hit=await c.match(r,{ignoreSearch:true});return hit||fetch(r);
+ })());
+});
