@@ -2,3 +2,5 @@
 .smart #decimal{min-width:48px;font-size:24px}.smart #answer{min-width:0}
 /* In very short portrait viewports, keep controls in the natural scroll flow rather than covering cards. */
 @media(max-height:640px) and (orientation:portrait){.smart-controls{position:static}.smart.training .top{position:static}}
+
+.smart-stacks{display:flex;justify-content:center;align-items:end;gap:5px}.smart-stack{flex:1;min-width:0;max-width:110px;text-align:center;display:grid;gap:2px}.smart-stack svg{width:100%;max-height:110px}.smart-stack b{font-size:14px;color:#fff}.smart-stack small{font-size:11px;color:#e3eee6}.smart #proVisual{text-align:center;color:#fff;display:grid;gap:4px}.smart #proVisual[hidden]{display:none!important}.smart #auditChoices button{min-height:52px}.smart #auditChoices[hidden]{display:none!important}

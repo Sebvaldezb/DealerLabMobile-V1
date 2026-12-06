@@ -1,9 +1,11 @@
-DEALERLAB MOBILE V6.0 RC1 — BLACKJACK PROFESSIONAL
+DEALERLAB MOBILE V6.0 RC3 — BONOS PROFESIONALES
 
-Actualización acumulativa sobre V5.5. Exporta el respaldo JSON en Progreso antes de subir todos los archivos a la raíz del mismo repositorio. No borres la instalación ni el almacenamiento local.
+Actualización acumulativa sobre RC2. Exporta un respaldo JSON en Progreso. Sube los 36 archivos a la raíz del repositorio existente. No desinstales ni borres el almacenamiento.
 
-Reparto inicial: P1 → PN → dealer, dos vueltas. Solicitudes de jugadores: P1 → PN. Liquidación final: PN → P1; submanos en su orden A–D. Las manos pasadas se cobran durante el turno. Apilado de cartas: derecha a izquierda, independiente del recorrido. Las rondas antiguas ya guardadas conservan su orden hasta completarse.
+Bonos Par Perfecto (6, 12, 25:1) y Lucky Lucky (1, 2, 3, 10, 30, 50, 100, 200:1). Apuestas de $25 y $50. Entrenamiento de reconocimiento, cálculo y fichas, individual o de siete posiciones; distribución natural o de refuerzo. Los premios son ganancia neta, sin la apuesta original.
 
-Nuevos indicadores de dirección y siguiente destino. Corrección del optimizador de fichas para que no dependa de una variable externa. Conserva todos los módulos y claves de historial.
+Desde el dealer: Lucky Lucky izquierda, Par Perfecto derecha, ambos debajo de la apuesta principal. Reparto y atención P1 → PN. Después de repartir, destapar primera carta del dealer y liquidar bonos PN → P1, primero Par Perfecto y luego Lucky Lucky en cada posición. Liquidación principal PN → P1. Apilado individual derecha a izquierda. Se conserva el límite de cuatro manos por posición. Los bonos usan exclusivamente las dos primeras cartas y la primera carta visible del dealer (solo las dos iniciales para Par Perfecto).
 
-Abre con Internet, busca actualización y comprueba V6.0 RC1; prueba modo avión. La validación en Safari real sigue pendiente.
+Smart Training incluye 12 competencias y 48 preguntas; diagnósticos anteriores de 28 y 40 se conservan, sin compararlos globalmente con los nuevos. Historial y sesiones existentes conservan sus claves. Las sesiones antiguas del simulador conservan sus reglas hasta completarse; inicia una nueva sesión y configura los bonos para probarlos.
+
+Abre con Internet, busca actualización y verifica V6.0 RC3. Comprueba los modos en modo avión. La validación de Safari real, servicio offline y persistencia en iPhone sigue pendiente. Los ajustes antiguos conservan cobertura parcial.
