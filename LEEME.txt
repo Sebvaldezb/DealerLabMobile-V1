@@ -1,3 +1,7 @@
+DEALERLAB MOBILE V7.1 — CÁLCULO MENTAL DE RULETA
+
+Actualización acumulativa de 42 archivos. Mantiene claves v70 y todos los entrenadores de Blackjack. Rangos 1–20, 21–50, 51–100 y mixto. Todas + 140 fuerza base sin pistas y sin repeticiones. Tres métodos explicados por operación: patrón del multiplicador, decenas/unidades y compensación. Las pistas opcionales se registran como intentos asistidos y no cuentan para dominio. Dominio de tabla base: últimos tres intentos sin pista correctos y de hasta 3 s cada uno. Criterio de entrenamiento, no estándar oficial. Sin cambios de reglas de mesa. El 25 sigue siendo aritmética únicamente. Safari y modo offline requieren validación real.
+
 DEALERLAB MOBILE V7.0 — ROULETTE / PRIMERA ETAPA
 
 Actualización acumulativa de V6.0. Subir los 42 archivos a la raíz; exportar respaldo antes. En Inicio, abrir Entrenar ruleta. Las pantallas de Blackjack conservan su versión de módulo V6.0.
