@@ -1,3 +1,15 @@
+DEALERLAB MOBILE V8.0 — ULTIMATE TEXAS HOLD’EM · LECTURA Y RESOLUCIÓN
+
+Actualización acumulativa de V7.1 con 46 archivos. Extrae el ZIP y sube los archivos a la raíz del mismo repositorio. Exporta respaldo en Progreso antes de actualizar; no desinstales ni borres datos. Desde Inicio → Entrenar Ultimate Texas. Las versiones visibles dentro de Blackjack y Ruleta conservan sus numeraciones propias.
+
+Nuevas prácticas: identificar la mejor jugada; seleccionar las cinco cartas óptimas de siete; duelo jugador vs dealer con motivo opcional; mesa de 3, 5 o 7 posiciones, primero calificación del dealer y después Pn→P1 (orden asumido por continuidad con Blackjack; confirmar protocolo local). Las comunitarias se comparten en toda la mesa. 52 cartas únicas y 52 casos base válidos con variación de palos, orden y rangos cuando conservan el criterio de desempate. Natural reparte una baraja aleatoria; refuerzo concentra casos difíciles, no representa la frecuencia real; Mixto combina ambos. El evaluador acepta cualquier combinación de cinco cartas igualmente óptima, no solo una selección física de referencia. Escalera A–5, comparación sin jerarquía por palo, kickers, par/tercia/full superiores, color por cinco valores, escalera, póquer y mesa que juega para ambos.
+
+El dealer califica con par o mejor. El resultado Dealer/Empate/Jugador en esta etapa compara las manos, NO instrucciones sobre cada apuesta. No incluye pagos Ante, Blind, Play, Trips ni protocolo de apuestas, todavía. Fuente de referencia: Nevada Gaming Control Board, Ultimate Texas Hold’em: https://www.gaming.nv.gov/siteassets/content/divisions/enforcement/rules-of-play/Ultimate_Texas_Hold_em.pdf . Verifica reglas y orden de tu casino.
+
+Historial y avance local separados (dealerlab.texas.v80 y dealerlab.texas.session.v80), incluidos en respaldo, Progreso y Analytics. Los errores se pueden repetir. Mantiene el tema, preferencias de tamaño de carta y señales de respuesta; no hay avance automático: el objetivo es revisar las mejores cinco sin memorizar resultados. Cada decisión tiene cronómetro; se excluyen pausa y retroalimentación. Duelo con motivo se registra como un acierto solo si ambos son correctos. En mesa cada calificación y cada comparación cuentan individualmente.
+
+Caché: 45 entradas. Comprobar instalación en el iPhone y validar modo avión, reanudación y persistencia. Conservar historial previo.
+
 DEALERLAB MOBILE V7.1 — CÁLCULO MENTAL DE RULETA
 
 Actualización acumulativa de 42 archivos. Mantiene claves v70 y todos los entrenadores de Blackjack. Rangos 1–20, 21–50, 51–100 y mixto. Todas + 140 fuerza base sin pistas y sin repeticiones. Tres métodos explicados por operación: patrón del multiplicador, decenas/unidades y compensación. Las pistas opcionales se registran como intentos asistidos y no cuentan para dominio. Dominio de tabla base: últimos tres intentos sin pista correctos y de hasta 3 s cada uno. Criterio de entrenamiento, no estándar oficial. Sin cambios de reglas de mesa. El 25 sigue siendo aritmética únicamente. Safari y modo offline requieren validación real.

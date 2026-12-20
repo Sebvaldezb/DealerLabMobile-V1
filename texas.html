@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#110e1b"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="stylesheet" href="app.css"><link rel="stylesheet" href="texas.css"><title>Ultimate Texas · DealerLab</title><script defer src="prefs.js"></script><script defer src="texas-core.js"></script><script defer src="texas.js"></script></head>
+<body><header class="top"><a class="brand" href="index.html"><span class="logo">♠</span>DealerLab</a><span class="grow"></span><small>Ultimate Texas</small></header>
+<main class="wrap texas">
+<section id="setup" class="stack">
+ <div class="tx-intro"><div class="eyebrow">Academia del dealer</div><h1>Ultimate Texas Hold’em</h1><p>Lee las cartas, identifica la mejor jugada y resuelve contra la casa.</p></div>
+ <div class="tx-modegrid" id="modes" aria-label="Actividad">
+  <button class="tx-mode" data-mode="identify" aria-pressed="false"><span class="tx-symbol">♣</span><b>Identificar jugada</b><small>Reconoce la jerarquía.</small></button>
+  <button class="tx-mode" data-mode="five" aria-pressed="false"><span class="tx-symbol">5</span><b>Mejores 5 cartas</b><small>Elige las que cuentan.</small></button>
+  <button class="tx-mode" data-mode="duel" aria-pressed="true"><span class="tx-symbol">⇄</span><b>Jugador vs dealer</b><small>Ganador y desempate.</small></button>
+  <button class="tx-mode" data-mode="table" aria-pressed="false"><span class="tx-symbol">▥</span><b>Resolver mesa</b><small>Califica y resuelve clientes.</small></button>
+ </div>
+ <div class="panel"><h2 id="modeTitle">Jugador vs dealer</h2><p class="muted" id="modeDesc">Compara las mejores cinco cartas de los dos lados.</p>
+  <label class="field">Tipo de reparto<select id="distribution"><option value="mixed">Mixto · partidas reales y refuerzo</option><option value="natural">Natural · baraja aleatoria</option><option value="focus">Refuerzo · situaciones seleccionadas</option></select></label>
+  <label class="field" id="topicField">Enfoque<select id="topic"></select></label>
+  <label class="field" id="seatField" hidden>Posiciones activas<select id="seats"><option>3</option><option selected>5</option><option>7</option></select></label>
+  <label class="field"><span id="countLabel">Preguntas</span><select id="count"><option>5</option><option selected>10</option><option>20</option><option>40</option></select></label>
+  <label class="check" id="whyField"><input id="why" type="checkbox" checked> Preguntar también por qué gana o empata</label>
+  <button class="primary" id="start">Comenzar práctica</button><button class="ghost" id="resume" hidden>Continuar sesión pendiente</button><p id="setupNote" class="muted" role="status"></p>
+ </div>
+ <div class="panel" id="progressPanel"><h2>Tu progreso en Texas</h2><div class="stats" id="overall"></div><div id="weak"></div><button id="review" hidden>Reforzar errores recientes</button><div id="history"></div></div>
+ <details class="panel"><summary><b>Guía rápida · manos y desempates</b></summary><p>Compara únicamente las mejores cinco de las siete disponibles: 2 privadas + 5 comunitarias. Es posible usar 0, 1 o 2 privadas.</p><div id="rankGuide" class="stack"></div><p>Un kicker solo decide si forma parte de las mejores cinco cartas. Los palos no rompen empates. El as puede ser bajo exclusivamente en A–2–3–4–5.</p><p>El dealer califica con par o superior, incluso si su jugada viene de las comunitarias. No calificar no equivale a perder la comparación.</p><p>Para esta etapa el resultado es de la mano, no el pago de Ante, Blind, Play o Trips.</p><a href="https://www.gaming.nv.gov/siteassets/content/divisions/enforcement/rules-of-play/Ultimate_Texas_Hold_em.pdf">Reglas de referencia</a></details>
+</section>
+<section id="game" class="stack" hidden>
+ <div class="row"><button class="ghost" id="pause">← Pausar</button><span class="grow"></span><small id="position"></small></div><div class="progress"><i id="bar"></i></div>
+ <div class="stats"><div class="stat"><small>Aciertos</small><b id="score">0</b></div><div class="stat"><small>Tiempo pregunta</small><b id="time">0.0 s</b></div><div class="stat"><small>Precisión</small><b id="accuracy">—</b></div></div>
+ <div class="tx-prompt"><h2 id="prompt"></h2><p id="instruction" class="muted"></p></div>
+ <div class="tx-table" id="felt"></div>
+ <div id="controls" class="stack"></div>
+ <div id="feedback" class="panel tx-feedback" role="status" aria-live="polite" hidden></div>
+ <button id="next" class="primary" hidden>Continuar</button><p id="saveNote" class="muted" role="status"></p>
+</section>
+<section id="done" class="stack" hidden><h1>Sesión completada</h1><div class="panel" id="summary"></div><div class="panel" id="errors"></div><button id="retry" hidden>Repetir casos con error</button><button id="again" class="primary">Nueva sesión</button><a class="btn" href="index.html">Regresar al inicio</a><p class="muted" id="doneNote"></p></section>
+</main></body></html>
