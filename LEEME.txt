@@ -1,3 +1,13 @@
+DEALERLAB MOBILE V8.1 — MENÚ Y ACTUALIZACIONES
+
+Publica el contenido descomprimido en la misma raíz de GitHub Pages, incluida la nueva hoja hub.css. Conserva el dominio y la ruta. Haz respaldo desde Progreso antes de actualizar. No hace falta borrar datos ni quitar el icono. En una instalación antigua, abre Inicio con conexión, busca actualización y vuelve a abrir la aplicación. Comprueba V8.1 en el encabezado y los 46 recursos en Ajustes → Diagnóstico. Comprueba también el modo avión y el historial en el dispositivo.
+
+El menú recuerda el juego, permite buscar entre los tres y ofrece acceso a las actividades. Progreso conserva el historial y los respaldos. Ajustes reúne la accesibilidad y el diagnóstico.
+Los recursos publicados se consultan al cargar las pantallas. Con Internet lento se usa la copia local tras 3.5 segundos si existe, y se actualiza en segundo plano si llega la respuesta. Los ejercicios abiertos no se recargan automáticamente. Los cambios requieren conexión y que el servidor ya entregue los archivos actualizados.
+Para futuras versiones cambia version y cache en release.js, añade los nuevos recursos a files y ajusta la versión visible en index.html. Publica todos los cambios juntos. Las ediciones de archivos ya incluidos también se consultan al navegar aunque el número siga igual.
+
+NOTAS DE VERSIONES ANTERIORES
+
 DEALERLAB MOBILE V8.0 — ULTIMATE TEXAS HOLD’EM · LECTURA Y RESOLUCIÓN
 
 Actualización acumulativa de V7.1 con 46 archivos. Extrae el ZIP y sube los archivos a la raíz del mismo repositorio. Exporta respaldo en Progreso antes de actualizar; no desinstales ni borres datos. Desde Inicio → Entrenar Ultimate Texas. Las versiones visibles dentro de Blackjack y Ruleta conservan sus numeraciones propias.

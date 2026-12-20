@@ -1,0 +1,36 @@
+.hub{--purple:#7041bd;--gap:14px;background:radial-gradient(ellipse 100% 390px at 50% 0,#8658cd20,transparent),var(--bg)}
+.hub .wrap{max-width:760px;padding:22px 16px calc(110px + env(safe-area-inset-bottom))}
+.hub .wrap,.hub .stack,.hub .panel,.hub .field{grid-template-columns:minmax(0,1fr)}
+.hub .top{padding-inline:max(16px,calc((100vw - 728px)/2));background:var(--bg)}
+.version{font-size:.8rem;text-decoration:none;font-weight:700;padding:12px}
+.hub h1{font-size:clamp(1.5rem,6vw,2rem);letter-spacing:-.04em;outline:none}
+.hub h2{font-size:1.2rem;letter-spacing:-.025em}
+.hub #home{gap:16px}.games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.games button{background:var(--surface);padding:8px 2px 12px;border-radius:18px;font-size:.94rem;overflow-wrap:anywhere;position:relative}
+.games [aria-pressed=true]{background:linear-gradient(150deg,#814cd6,#52229d);color:white;border-color:#c9acff;box-shadow:0 5px 16px #52198635}
+.games [aria-pressed=true]:after{content:'✓';position:absolute;right:7px;top:6px;font-size:13px}
+.art{height:68px;display:flex;align-items:center;justify-content:center;position:relative}
+.art i{font:800 15px/1.25 system-ui;background:#fffcf5;color:#171426;transform:rotate(-14deg);height:46px;width:33px;padding:3px 0;border-radius:5px;box-shadow:0 3px 5px #0004}
+.art i+i{transform:rotate(12deg) translateY(3px);margin-left:-11px;color:#bf2343}
+[data-game=tx] i:first-child{color:#bf2343}[data-game=tx] i+i{color:#171426}
+.art em{position:absolute;width:26px;height:26px;bottom:5px;left:50%;background:#3c51ae;border:4px dashed white;border-radius:50%;box-shadow:0 0 0 2px #33469b,0 3px 5px #0007}
+.art u{border-radius:50%;height:55px;width:55px;background:radial-gradient(circle,#fbd58a 9%,#8e4e23 11%,#d4924f 28%,#543321 30%,#f0cf87 34%,transparent 36%),conic-gradient(#22805d 12deg,transparent 12deg),repeating-conic-gradient(#bb1e3f 0 12deg,#211d29 12deg 24deg);border:4px solid #dbac66;box-shadow:inset 0 0 0 1px #ffde98,0 4px 0 #81522f}
+.finder{display:flex;align-items:center;border:1px solid var(--line);background:var(--surface);border-radius:15px;padding:0 16px;gap:13px}
+.finder span{border:2px solid var(--muted);width:15px;height:15px;position:relative;border-radius:50%;flex:none}
+.finder span:after{content:'';width:7px;height:2px;position:absolute;background:var(--muted);transform:rotate(45deg);left:10px;top:12px}
+.finder input{width:100%;min-width:0;background:none;border:none;color:var(--text);min-height:48px;outline:none}
+.finder:focus-within{outline:2px solid var(--accent)}.finder input::placeholder{color:var(--muted);opacity:1}
+#overview{font-size:.86rem;padding-block:13px}.hub #choices{display:grid;gap:10px}
+#choices h3{color:var(--accent);font-size:.83rem;letter-spacing:.02em;margin-top:4px}
+.exerciseList{background:var(--surface);border:1px solid var(--line);border-radius:17px;padding:0 15px}
+.exercise{display:flex;align-items:center;text-decoration:none;color:var(--text);gap:14px;padding:14px 0;scroll-margin:90px}
+.exercise+.exercise{border-top:1px solid var(--line)}.exercise small{display:block;font-size:.84rem;line-height:1.35;margin-top:3px}
+.arrow{font-size:1.55rem;color:var(--accent)}.exercise:hover b,.exercise:focus-visible b{text-decoration:underline}
+.resumes{display:grid;gap:8px}.resumes:not(:has(a:not([hidden]))){display:none}
+.resumes a{padding:14px;border-radius:14px;background:var(--raised);font-weight:700;text-decoration:none}
+.hub .nav{box-shadow:0 -6px 25px #0001}.hub .nav button{font-size:.9rem;border-color:transparent;padding-inline:4px}
+.hub .nav button[aria-current=page]{background:var(--raised);color:var(--accent);border-color:var(--accent)}
+.hub .field input{max-width:100%}.hub select{color:var(--text);font-size:1rem}.hub .check{min-height:46px}
+.hub .panel,.hub .entry{overflow-wrap:anywhere}.hub summary{cursor:pointer;padding-block:10px}
+@media(max-width:360px){.hub .wrap{padding-inline:10px}.games{gap:5px}.games button{font-size:.82rem}}
+@media(min-width:650px){.games button{display:flex;align-items:center;justify-content:center;gap:20px;font-size:1rem}.exercise{padding-block:16px}}
